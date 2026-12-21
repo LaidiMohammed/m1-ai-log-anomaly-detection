@@ -1,0 +1,25 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data — never commit (exceeds GitHub 100 MB limit / 50 MB staging rule)
+data/HDFS.log
+data/preprocessed/HDFS.log
+data/preprocessed/*.log
+data/*.zip
+data/preprocessed/Event_traces.csv
+data/preprocessed/HDFS.npz
+data/preprocessed/Event_occurrence_matrix.csv
+
+# Large derived artifacts
+outputs/windows.npz
+outputs/*.pt
+outputs/predictions.csv
+
+# NOTE: the following small evidence files are intentionally NOT ignored:
+# outputs/metrics.csv, outputs/anomalies_with_ai_explanation.csv,
+# outputs/threshold.json, outputs/train_history.json, outputs/data_summary.json,
+# outputs/model_config.json, outputs/comparison.md, outputs/data_summary.md,
+# outputs/explanations.json, outputs/explanations.md, outputs/flagged_sequences.json

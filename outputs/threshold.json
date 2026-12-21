@@ -1,0 +1,9 @@
+{
+  "method": "quantile_of_reconstruction_errors_on_normal_validation_windows",
+  "quantile": 0.99,
+  "value": 0.11988332122564316,
+  "validation_normal_windows": 111644,
+  "validation_mean_error": 0.00566093882613983,
+  "validation_std_error": 0.06225687795509655,
+  "label_leakage": "none \u2014 validation contains only normal windows; test labels unused"
+}

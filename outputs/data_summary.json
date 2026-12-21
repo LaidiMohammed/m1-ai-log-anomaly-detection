@@ -1,0 +1,32 @@
+{
+  "data_file": "C:\\Users\\pc\\Documents\\etude\\m1\\2P\\m1-ai-log-anomaly-detection\\data\\preprocessed\\Event_traces.csv",
+  "label_file": "C:\\Users\\pc\\Documents\\etude\\m1\\2P\\m1-ai-log-anomaly-detection\\data\\preprocessed\\anomaly_label.csv",
+  "template_file": "C:\\Users\\pc\\Documents\\etude\\m1\\2P\\m1-ai-log-anomaly-detection\\data\\preprocessed\\HDFS.log_templates.csv",
+  "source_url": "https://github.com/logpai/loghub/tree/master/HDFS",
+  "n_blocks": 575061,
+  "label_counts": {
+    "Normal": 558223,
+    "Anomaly": 16838
+  },
+  "real_anomaly_rate": 0.02928,
+  "label_semantics": "REAL block-level labels from anomaly_label.csv (Normal=0, Anomaly=1). y_proxy is a secondary weak signal and is never used for training or threshold fitting.",
+  "event_vocabulary": 29,
+  "window_size": 20,
+  "truncate_mode": "first",
+  "split_strategy": "random",
+  "seed": 42,
+  "split_sizes": {
+    "train_normal": 50000,
+    "val_normal": 111644,
+    "test_total": 128484,
+    "test_normal": 111646,
+    "test_anomaly": 16838,
+    "test_anomaly_rate": 0.131051
+  },
+  "quality": {
+    "skipped_unlabeled": 0,
+    "trace_label_mismatch": 0,
+    "truncated_windows": 141170,
+    "padded_windows": 408820
+  }
+}

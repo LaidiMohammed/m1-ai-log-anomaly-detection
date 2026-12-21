@@ -1,0 +1,9 @@
+{
+  "model_type": "autoencoder",
+  "vocab_size": 30,
+  "window_size": 20,
+  "emb_dim": 16,
+  "hidden_dim": 64,
+  "latent_dim": 16,
+  "seed": 42
+}

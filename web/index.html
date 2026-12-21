@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M1 — Détection d'anomalies HDFS</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 780px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { font-size: 1.8rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #ddd; padding: .5rem; text-align: left; }
+    code { background: #f3f3f3; padding: .1rem .3rem; }
+    .note { color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>Projet 8 — Détection d'anomalies sur séquences de journaux HDFS</h1>
+  <p>Autoencodeur non supervisé entraîné sur des blocs normaux uniquement. Jeu public HDFS_v1 (Loghub) : 575 061 blocs, dont 16 838 anomalies réelles (2,93 %).</p>
+
+  <h2>Résultats mesurés (étiquettes réelles au niveau bloc)</h2>
+  <table>
+    <tr><th>Modèle</th><th>Precision</th><th>Recall</th><th>F1</th><th>ROC-AUC</th></tr>
+    <tr><td>Autoencodeur</td><td>0,9201</td><td>0,7642</td><td>0,8349</td><td>0,9719</td></tr>
+    <tr><td>Isolation Forest</td><td>0,7248</td><td>0,0849</td><td>0,1520</td><td>0,7947</td></tr>
+  </table>
+  <p>Seuil 0,119883 calibré sur 111 644 blocs normaux de validation. 50 000 blocs normaux utilisés à l'entraînement, 10 époques, aucune valeur NaN.</p>
+
+  <h2>Explications locales</h2>
+  <p>Les blocs signalés sont expliqués par un LLM local (<code>deepseek-r1:8b</code> via Ollama) : 8 explications obtenues sur 10 blocs signalés. Les causes proposées sont des hypothèses, pas des vérités établies.</p>
+
+  <p class="note">Page de synthèse publique : aucun journal brut, aucun modèle ni jeu de données n'est exposé. Dépôt privé : <a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection">m1-ai-log-anomaly-detection</a>.</p>
+</body>
+</html>
